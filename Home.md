@@ -18,5 +18,4 @@ This platform is aimed to solve the following problems:
 <li>(Waiter) It will be possible to receive live notifications if a table is calling</li>
 <li>(Waiter) It will be possible to take a table and see all tables you serve</li>
 <li>(Waiter) It will be possible to call the client to confirm his booking</li>
-<li></li>
 </ul>
