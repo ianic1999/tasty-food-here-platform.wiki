@@ -1,6 +1,6 @@
 |Issue|Functional Requirement|Test Case|
 |:---:|---|:---:|
-|#1|As a waiter, I want to register into the system from the mobile application.||
+|[#1](../issues/1)|As a waiter, I want to register into the system from the mobile application.||
 |#2|As a waiter, I want to login into the system from the mobile application.||
 |#3|As a waiter, I want to see all tables that I serve.||
 |#4|As a waiter, I want to confirm a booking by calling the client.||
