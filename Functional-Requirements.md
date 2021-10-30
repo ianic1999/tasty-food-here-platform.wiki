@@ -5,7 +5,7 @@
 |#3|As a waiter, I want to see all tables that I serve.||
 |#4|As a waiter, I want to confirm a booking by calling the client.||
 |#5|As a waiter, I want to add orders for a table.||
-|#6|As a waiter, I want to receive live notifications from clients.||
+|#6|As a waiter, I want to receive notifications from clients.||
 |#7|As an administrator, I want to confirm the registration of a waiter and enable it.||
 |#8|As an administrator, I want to add/update/remove waiters.||
 |#9|As an administrator, I want to add/update/remove menu items.||
