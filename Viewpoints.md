@@ -34,4 +34,4 @@
 
 ## Web App Use Case Diagram
 
-![Web App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Use%20Case%Web%20Diagram.png)
+![Web App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Use%20Case%20Web%20Diagram.png)
