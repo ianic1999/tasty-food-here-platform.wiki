@@ -1,4 +1,4 @@
 ##Here you can see some viewpoints implemented during documentation session
 
 ##Backend Function Viewpoint
-![Backend Function Viewpoint](./diagrams/Backend Functional Viewpoint.png)
+<img src="/diagram/Backend Functional Viewpoint.png" alt="Backend Functional Viewpoint" style="height: 100px; width:100px;"/>
