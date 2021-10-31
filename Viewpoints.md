@@ -1,5 +1,5 @@
 ## Here you can see some viewpoints implemented during documentation session
 
-##Backend Function Viewpoint
+## Backend Function Viewpoint
 
-<img src="diagram/Backend Functional Viewpoint.png" alt="Backend Functional Viewpoint" style="height: 100px; width:100px;"/>
+![Backend Function Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Backend%20Functional%20Viewpoint.png)
