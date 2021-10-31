@@ -12,6 +12,26 @@
 
 ![Deployment Functional Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Deployment%20Viewpoint.png)
 
-## Class Diagram Viewpoint
+## Class View
 
-![Class Diagram Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%Diagram.png)
+![Class Diagram Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%20Diagram.png)
+
+## Repository View
+
+![Repository Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%20Repository%20Diagram.png)
+
+## Service View
+
+![Service Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Service%20Diagram.png)
+
+## Class Relationship View
+
+![Class Relationalship Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Relationship%20Diagram.png)
+
+## Mobile App Use Case Diagram
+
+![Mobile App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/User%20Case%20Mobile%20Diagram.png)
+
+## Web App Use Case Diagram
+
+![Web App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/User%20Case%Web%20Diagram.png)
