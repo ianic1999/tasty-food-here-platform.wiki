@@ -18,7 +18,7 @@
 
 ## Repository View
 
-![Repository Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%20Repository%20Diagram.png)
+![Repository Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%20Repository%20View.png)
 
 ## Service View
 
@@ -30,8 +30,8 @@
 
 ## Mobile App Use Case Diagram
 
-![Mobile App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/User%20Case%20Mobile%20Diagram.png)
+![Mobile App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Use%20Case%20Mobile%20Diagram.png)
 
 ## Web App Use Case Diagram
 
-![Web App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/User%20Case%Web%20Diagram.png)
+![Web App Use Case Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Use%20Case%Web%20Diagram.png)
