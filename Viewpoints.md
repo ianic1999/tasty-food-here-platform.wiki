@@ -14,7 +14,7 @@
 
 ## Entity Relationsip Diagram
 
-![Entity Relationsip Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Entity%20Diagram.png)
+![Entity Relationsip Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/develop/diagrams/Entity%20Diagram.png)
 
 ## Class View
 
