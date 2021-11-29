@@ -12,6 +12,10 @@
 
 ![Deployment Functional Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Deployment%20Viewpoint.png)
 
+## Entity Relationsip Diagram
+
+![Entity Relationsip Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Entity%20Diagram.png)
+
 ## Class View
 
 ![Class Diagram Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Class%20Diagram.png)
