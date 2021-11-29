@@ -4,7 +4,7 @@ For this project, logging were configured using Log4j. Configuration can be foun
 
 In order to use log4j, first `pom.xml` file should be updated. The following dependency should be added:
 
-`       <dependency> <br>
+`       <dependency>`<br>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter</artifactId>
             <exclusions>
