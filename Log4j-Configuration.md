@@ -5,15 +5,15 @@ For this project, logging were configured using Log4j. Configuration can be foun
 In order to use log4j, first `pom.xml` file should be updated. The following dependency should be added:
 
 `       <dependency>`<br>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter</artifactId>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.springframework.boot</groupId>
-                    <artifactId>spring-boot-starter-logging</artifactId>
-                </exclusion>
-            </exclusions>
-        </dependency>
+            `<groupId>org.springframework.boot</groupId>`<br>
+            `<artifactId>spring-boot-starter</artifactId>`<br>
+            `<exclusions>`<br>
+             `   <exclusion>`<br>
+              `      <groupId>org.springframework.boot</groupId>`<br>
+               `     <artifactId>spring-boot-starter-logging</artifactId>`<br>
+              `  </exclusion>`<br>
+            `</exclusions>`<br>
+        `</dependency>`<br>
 `
 
 This will discard the default logger and will use the configured one.
