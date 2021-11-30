@@ -18,7 +18,7 @@ In order to use log4j, first `pom.xml` file should be updated. The following dep
 
 This will discard the default logger and will use the configured one.
 
-Our configuration contains 2 logging appenders: Console and File.
+Our configuration can be found in `/main/resources/log4j.xml` file. It contains 2 logging appenders: Console and File.
 All logs will be printed to the console as well as in `logs/application.log` file.
 Logs level can be set for each needed logical component.
 
