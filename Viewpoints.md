@@ -6,7 +6,7 @@
 
 ## Frontend Functional Viewpoint
 
-![Frontend Function Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/main/diagrams/Frontend%20Functional%20Viewpoint.png)
+![Frontend Function Viewpoint](https://github.com/ianic1999/tasty-food-here-platform/blob/develop/diagrams/Frontend%20Functional%20Viewpoint.png)
 
 ## Deployment Functional Viewpoint
 
