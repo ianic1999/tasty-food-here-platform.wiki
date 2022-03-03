@@ -1,0 +1,1 @@
+![Cache Diagram](https://github.com/ianic1999/tasty-food-here-platform/blob/develop/diagrams/Cache%20Diagram.png)
