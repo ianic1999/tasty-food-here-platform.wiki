@@ -1,0 +1,1 @@
+![Mobile App Flow](https://github.com/ianic1999/tasty-food-here-platform/blob/develop/diagrams/Mobile%20flow.png)
